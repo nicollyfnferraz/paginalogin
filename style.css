@@ -1,0 +1,94 @@
+
+
+:root {
+    --cor-fundo-pagina: #c9e829; 
+    --cor-fundo-caixa: #000;
+    --cor-texto-principal: #fff;
+    --cor-fundo-input: #fff;
+    --cor-fundo-botao: #ca0314; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo-pagina);
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    min-height: 100vh;
+}
+
+.login-box {
+    background-color: var(--cor-fundo-caixa);
+    padding: 40px 60px;
+    border-radius: 10px;
+    width: 85%;
+    max-width: 850px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+}
+
+.login-box h1 {
+    color: var(--cor-texto-principal);
+    margin-bottom: 30px;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.login-form {
+    width: 100%; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-group {
+    width: 100%; 
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    color: var(--cor-texto-principal);
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--cor-fundo-input);
+    color: #333;
+    font-size: 16px;
+    outline: none;
+}
+
+
+.login-button {
+    width: 100%;
+    max-width: 200px;
+    background-color: var(--cor-fundo-botao);
+    color: var(--cor-texto-principal);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.login-button:hover {
+    background-color: #b00212;
+}
